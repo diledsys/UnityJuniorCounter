@@ -4,7 +4,9 @@ using UnityEngine;
 
 public class CounterWithCoroutine : MonoBehaviour
 {
+    [Header("Canvas")]
     [SerializeField] private TMP_Text _counterText;
+    [Header("Set the interval")]
     [SerializeField] private float _interval = 0.5f;
     private int _counter;
     private bool _isRunning;
